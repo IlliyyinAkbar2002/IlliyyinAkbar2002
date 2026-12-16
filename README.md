@@ -1,6 +1,6 @@
 # :raised_hand: Hi There! I'm Illiyyin Akbar Ariyanto
 
-**`Software Engineer | Full-Stack Engineer (Web3/Blockchain/Cryto Ethereum/Smart-Contract Engineers/Front End Developer/Back End Developer/Mobile Engineer)`**
+**`Software Engineer | Full-Stack Engineer (Web3/Blockchain/Smart-Contract Engineers/Front End Developer/Back End Developer/Mobile Engineer)`**
 
 <!-- <img align="justify" width="950" src="https://media.giphy.com/media/WYbMXWjyz76FVJjGr0/giphy.gif" /> -->
 
@@ -12,7 +12,7 @@
   />
 </p>
 
-I'm a Software Engineering Graduate Telkom University. I'm studying the Solidity, Python, Javascript, Rust programming. 
+I'm a Software Engineering Graduate Telkom University. I'm studying the Solidity, Rust programming, Web3.js. 
 
 ### 🧰 Languages and Tools
 
